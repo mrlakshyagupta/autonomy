@@ -18,6 +18,8 @@ Components are reusable building blocks. Each project in `projects/` picks the c
 
 ## Learning path
 
+The full study plan, with the core sources for each stage, is in [docs/learning-plan.md](docs/learning-plan.md). Each component folder's README has a **Learn** list of curated books, courses, papers, docs and videos.
+
 | # | Stage | Where the work lives | Milestone |
 |---|-------|----------------------|-----------|
 | 0 | Foundations: linear algebra, probability, Python + C++, Linux | `docs/notes/` | Worked exercises |
