@@ -1,52 +1,49 @@
 # Autonomy
 
-My end-to-end learning path for autonomous robotics, from math foundations to a robot that navigates on its own.
+Everything needed to build autonomous robots end to end, physical and digital, plus the projects that tie it together.
+
+## Layout
+
+| Folder | Side | What's inside |
+|---|---|---|
+| [hardware/](hardware/) | Physical | Mechanical, electronics, sensors, actuators, power, compute |
+| [firmware/](firmware/) | Physical ↔ digital | Microcontroller code: motor control, sensor I/O, comms |
+| [software/](software/) | Digital | The autonomy stack: middleware, drivers, perception, state estimation, SLAM, planning, control, navigation, learning |
+| [simulation/](simulation/) | Digital | Robot models and worlds for testing before hardware |
+| [projects/](projects/) | Both | End-to-end robots built from the components above |
+| [tools/](tools/) | Digital | Calibration, logging, visualization, setup scripts |
+| [docs/](docs/) | | Learning path, notes, design decisions |
+
+Components are reusable building blocks. Each project in `projects/` picks the components it needs and documents how they fit together.
 
 ## Learning path
 
-| # | Stage | Topics | Milestone project |
-|---|-------|--------|-------------------|
-| 0 | Foundations | Linear algebra, probability, Python + C++, Linux, Git | Notebook of worked exercises |
-| 1 | Kinematics & dynamics | Frames, transforms, quaternions, forward/inverse kinematics, differential-drive models | 2D robot simulator in Python |
-| 2 | ROS 2 | Nodes, topics, services, actions, launch files, TF2, URDF | Teleoperated robot in Gazebo |
-| 3 | Perception | Cameras, LiDAR, IMU, OpenCV, point clouds, object detection | Obstacle detector from sensor data |
-| 4 | State estimation | Bayes filters, Kalman / EKF / UKF, particle filters, sensor fusion | EKF fusing odometry + IMU |
-| 5 | Localization & mapping | Occupancy grids, scan matching, SLAM (slam_toolbox, ORB-SLAM) | Map a simulated environment |
-| 6 | Planning | A*, Dijkstra, RRT/RRT*, costmaps, trajectory optimization | Global + local planner |
-| 7 | Control | PID, pure pursuit, Stanley, LQR, MPC | Path-tracking controller |
-| 8 | Navigation stack | Nav2, behavior trees, recovery behaviors | Autonomous navigation in sim |
-| 9 | Learning-based robotics | Imitation learning, RL, sim-to-real | RL policy for a simple task |
-| 10 | Capstone | Real hardware (e.g. TurtleBot / RC car + Jetson / Raspberry Pi) | Robot that maps and navigates a real room |
-
-## Repo layout
-
-```
-00-foundations/
-01-kinematics/
-02-ros2/
-03-perception/
-04-state-estimation/
-05-slam/
-06-planning/
-07-control/
-08-navigation/
-09-learning/
-10-capstone/
-notes/
-```
-
-Each folder holds code, notes, and a short write-up of what I learned.
+| # | Stage | Where the work lives | Milestone |
+|---|-------|----------------------|-----------|
+| 0 | Foundations: linear algebra, probability, Python + C++, Linux | `docs/notes/` | Worked exercises |
+| 1 | Kinematics & dynamics | `software/control/`, `simulation/` | 2D robot simulator |
+| 2 | ROS 2 | `software/middleware/` | Teleoperated robot in sim |
+| 3 | Hardware basics: motors, sensors, power, MCUs | `hardware/`, `firmware/` | Motor + encoder test rig |
+| 4 | Perception | `software/perception/`, `software/drivers/` | Obstacle detector |
+| 5 | State estimation | `software/state-estimation/` | EKF fusing odometry + IMU |
+| 6 | Localization & mapping | `software/localization-mapping/` | Map a simulated world |
+| 7 | Planning | `software/planning/` | Global + local planner |
+| 8 | Control | `software/control/` | Path-tracking controller |
+| 9 | Navigation stack | `software/navigation/` | Autonomous navigation in sim |
+| 10 | Learning-based robotics | `software/learning/` | RL policy for a simple task |
+| 11 | Capstone | `projects/diff-drive-rover/` | Real robot that maps and navigates a room |
 
 ## Progress
 
-- [ ] 00 Foundations
-- [ ] 01 Kinematics & dynamics
-- [ ] 02 ROS 2
-- [ ] 03 Perception
-- [ ] 04 State estimation
-- [ ] 05 Localization & mapping
-- [ ] 06 Planning
-- [ ] 07 Control
-- [ ] 08 Navigation stack
-- [ ] 09 Learning-based robotics
-- [ ] 10 Capstone
+- [ ] 0 Foundations
+- [ ] 1 Kinematics & dynamics
+- [ ] 2 ROS 2
+- [ ] 3 Hardware basics
+- [ ] 4 Perception
+- [ ] 5 State estimation
+- [ ] 6 Localization & mapping
+- [ ] 7 Planning
+- [ ] 8 Control
+- [ ] 9 Navigation stack
+- [ ] 10 Learning-based robotics
+- [ ] 11 Capstone

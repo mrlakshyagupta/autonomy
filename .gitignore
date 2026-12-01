@@ -6,3 +6,5 @@ install/
 log/
 .ipynb_checkpoints/
 .DS_Store
+*.bag
+*.mcap
